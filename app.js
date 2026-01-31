@@ -364,7 +364,7 @@ const handleChoice = (event) => {
 
   if (state.solved) return;
 
-  if (botcha.grid) {
+  if (botcha.question.grid) {
     const pathLabel = button.dataset.path;
     const scores = botcha.question.paths.map((path) =>
       getPathScore(botcha.question.grid, path.coords)
